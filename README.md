@@ -97,5 +97,5 @@ All routes are mounted under the `/api/todos` base path (so the full paths below
 ## Notes / Troubleshooting
 - Ensure `MONGO_URI` is valid and includes the database name.
 - Watch server logs for connection messages: `MongoDB connected sucessfully` and `Your API is running on <PORT>`.
-- Use tools like Postman or curl to test endpoints. Example POST with curl:
+- Use tools like Postman or curl to test endpoints
 
